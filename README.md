@@ -67,6 +67,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 - [QF Solver](https://github.com/emptiesvoid-cloud/QF_solver) – Open-source Python finite-element solver for structural mechanics and dynamics, with explicit verification and reproducibility evidence ![Python](media/icon/python.png)
 - [scikit-fem](https://scikit-fem.readthedocs.io/en/latest/) – Simple finite element assemblers
 - [scikit-topt](https://github.com/kevin-tofu/scikit-topt) – Scikit Topology Optimization with SciPy
+- [SolveTide](https://github.com/nazeeh111/SolveTide) - CPU finite-element solver for heat and elasticity problems with gradient inspection (MIT).
 - [Symfem](https://symfem.readthedocs.io/en/latest/) – A symbolic finite element definition library
 - [topopt-rs](https://github.com/cmccomb/topopt-rs) – Rust library for 2D structural topology optimization using finite-element analysis, inspired by Sigmund's 99-line MATLAB code
 - [TrussMe](https://github.com/cmccomb/TrussMe) – Python library for linear truss analysis and sizing optimization, including member forces, deflections, mass, and safety factors
