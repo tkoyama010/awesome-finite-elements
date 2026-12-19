@@ -11,7 +11,8 @@ repos:
     rev: v2.4.3
     hooks:
       - id: codespell
-        args: ["-L", ""]
+        # "statics" is the branch of mechanics, not a typo for "statistics".
+        args: ["-L", "statics"]
   - repo: https://github.com/rbubley/mirrors-prettier
     rev: v3.9.10
     hooks:
