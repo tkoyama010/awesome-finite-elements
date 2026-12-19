@@ -85,6 +85,15 @@
       "contributions": [
         "doc"
       ]
+    },
+    {
+      "login": "janvorisek",
+      "name": "Jan Vorisek",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26581833?v=4",
+      "profile": "https://elementarium.app",
+      "contributions": [
+        "doc"
+      ]
     }
   ],
   "contributorsPerLine": 7,
