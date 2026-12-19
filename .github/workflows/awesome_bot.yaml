@@ -13,7 +13,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Ruby
-        uses: ruby/setup-ruby@13e7a03dc3ac6c3798f4570bfead2aed4d96abfb
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973
       - name: Checks
         run: |
           bundle install

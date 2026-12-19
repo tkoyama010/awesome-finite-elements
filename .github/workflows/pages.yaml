@@ -20,7 +20,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up uv
-        uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
         with:
           python-version: "3.13"
       - name: Build the gallery
@@ -28,7 +28,7 @@ jobs:
       # Downloadable from the run summary. This is how reviewers preview a pull
       # request opened from a fork, which cannot deploy anywhere.
       - name: Upload the site
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: gallery-preview
           path: _site
@@ -48,12 +48,12 @@ jobs:
         with:
           persist-credentials: false
       - name: Download the site
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:
           name: gallery-preview
           path: _site
       - name: Publish to gh-pages
-        uses: JamesIves/github-pages-deploy-action@d92aa235d04922e8f08b40ce78cc5442fcfbfa2f
+        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445
         with:
           branch: gh-pages
           folder: _site
@@ -77,12 +77,12 @@ jobs:
         with:
           persist-credentials: false
       - name: Download the site
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:
           name: gallery-preview
           path: _site
       - name: Deploy the preview
-        uses: rossjrw/pr-preview-action@ffa7509e91a3ec8dfc2e5536c4d5c1acdf7a6de9
+        uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976
         with:
           source-dir: _site
           action: deploy
@@ -101,6 +101,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Remove the preview
-        uses: rossjrw/pr-preview-action@ffa7509e91a3ec8dfc2e5536c4d5c1acdf7a6de9
+        uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976
         with:
           action: remove
