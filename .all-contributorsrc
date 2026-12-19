@@ -76,6 +76,15 @@
       "contributions": [
         "doc"
       ]
+    },
+    {
+      "login": "boettchergarron-ship-it",
+      "name": "boettchergarron-ship-it",
+      "avatar_url": "https://avatars.githubusercontent.com/u/361839717?v=4",
+      "profile": "https://github.com/boettchergarron-ship-it",
+      "contributions": [
+        "doc"
+      ]
     }
   ],
   "contributorsPerLine": 7,
