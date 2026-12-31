@@ -61,6 +61,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 - [Femwell](https://github.com/HelgeGehring/femwell) – FEM mode solver for photonic waveguides
 - [GetFEM](https://getfem.org) – Framework for solving systems of coupled nonlinear PDEs.
 - [Gridap.jl](https://github.com/gridap/Gridap.jl) – Grid-based approximation of partial differential equations in Julia
+- [LAMINAX](https://github.com/nickalma/laminax) – Structural analysis of FDM 3D-printed parts with the material read from their G-code, built on FEniCSx ![Python](media/icon/python.png)
 - [MFEM](https://mfem.org/) – Lightweight, general, scalable C++ library for finite element methods
 - [ppf-contact-solver](https://github.com/st-tech/ppf-contact-solver) – A contact solver for physics-based simulations involving shells, solids and rods.
 - [pyelmer](https://github.com/nemocrys/pyelmer) – A python interface to Elmer.
