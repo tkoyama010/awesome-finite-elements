@@ -67,6 +67,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 - [PyMAPDL](https://github.com/ansys/pymapdl) – The PyMAPDL project supports Pythonic access to MAPDL.
 - [QF Solver](https://github.com/emptiesvoid-cloud/QF_solver) – Open-source Python finite-element solver for structural mechanics and dynamics, with explicit verification and reproducibility evidence ![Python](media/icon/python.png)
 - [Ratchet](https://github.com/ratchet-design/ratchet) – Free, open-source local MCP server for mechanical FEA on single parts (STEP in, safety factor, stress pictures and report out); GPL-3.0-or-later
+- [SA-FEA](https://www.sa-fea.com/) – Browser-based FEA suite for linear static, nonlinear, and modal analysis, with STEP, IGES, and STL import and automatic tetrahedral meshing; commercial and closed source, with a free account for models below an element limit
 - [scikit-fem](https://scikit-fem.readthedocs.io/en/latest/) – Simple finite element assemblers
 - [scikit-topt](https://github.com/kevin-tofu/scikit-topt) – Scikit Topology Optimization with SciPy
 - [SolveTide](https://github.com/nazeeh111/SolveTide) - CPU finite-element solver for heat and elasticity problems with gradient inspection (MIT).
